@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+build/
+dist/
+*.spec
+config.json*
+app.log*
+# generados por instalar.py
+arrancar.pyw
+*.cmd
+*.command
+wallboard.ico
+wallboard.icns
